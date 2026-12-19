@@ -1,0 +1,76 @@
+{
+  "name": "Mumtaz Store",
+  "canonical": "https://toko.mumtaz.id/",
+  "locale": "id-ID",
+  "address": "7M5C+XQ6, Bajingjowo, Kec. Sarang, Kabupaten Rembang, Jawa Tengah 59274, Indonesia",
+  "timezone": "Asia/Jakarta",
+  "hours": {
+    "open": "07:30",
+    "close": "21:00",
+    "days": null
+  },
+  "whatsapp": "6282225566147",
+  "email": "mumtazsarang9@gmail.com",
+  "tiktokUrl": "https://www.tiktok.com/@mumtaz.sarang",
+  "mapsUrl": null,
+  "instagramUrl": "https://www.instagram.com/mumtaz.sarang/",
+  "shopeeUrl": "https://shopee.co.id/toko.mumtazsarang",
+  "mimMapsUrl": "https://maps.app.goo.gl/uJ2SjKGdAoQFdcDL9",
+  "mimCoordinates": "-6.7403842,111.6723287",
+  "logo": "/images/mumtaz-gold.png",
+  "hero": {
+    "src": "/images/mim-store.webp",
+    "kind": "actual",
+    "alt": "Fasad MIM Store pada malam hari, dengan kisi-kisi keemasan dan etalase yang menyala.",
+    "position": "50% 50%"
+  },
+  "categories": [
+    "jam-tangan",
+    "sarung",
+    "konter",
+    "jne"
+  ],
+  "gallery": [
+  {
+    "name": "Mumtaz · Toko sarung",
+    "photos": [
+      {
+        "src": "/gallery/mumtaz-1.webp",
+        "alt": "Fasad toko komputer pada siang hari",
+        "temporary": true
+      },
+      {
+        "src": "/gallery/mumtaz-2.webp",
+        "alt": "Deretan laptop di ruang pajang",
+        "temporary": true
+      },
+      {
+        "src": "/gallery/mumtaz-3.webp",
+        "alt": "Detail etalase laptop",
+        "temporary": true
+      }
+    ]
+  },
+  {
+    "name": "MIM Cell · Konter",
+    "photos": [
+      {
+        "src": "/gallery/mim-1.webp",
+        "alt": "Rak aksesori dan kotak printer",
+        "temporary": true
+      },
+      {
+        "src": "/gallery/mim-2.webp",
+        "alt": "Tampak depan toko pada malam hari",
+        "temporary": true
+      },
+      {
+        "src": "/gallery/mim-3.webp",
+        "alt": "Meja peragaan perangkat elektronik",
+        "temporary": true
+      }
+    ]
+  }
+],
+  "testimonials": []
+}
